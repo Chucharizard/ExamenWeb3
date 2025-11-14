@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\controllers\\proveedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:controllers\\proveedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\webapi1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:webapi1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\services\\proveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:services\\proveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\services\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:services\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\webapi1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:webapi1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\dtos\\deleteuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\dtos\\deleteuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|c:\\users\\usuario\\downloads\\panexa\\examenweb3\\webapi1\\models\\dtos\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD945C4-7A92-4654-88F0-8BFFF3A884C5}|WebAPI1.csproj|solutionrelative:models\\dtos\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 159,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T00:33:35.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Producto.cs",
+              "RelativeToolTip": "Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:32:50.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WebAPI1.http",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\WebAPI1.http",
+              "RelativeDocumentMoniker": "WebAPI1.http",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\WebAPI1.http",
+              "RelativeToolTip": "WebAPI1.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-14T00:32:16.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T00:32:05.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProveedorService.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\ProveedorService.cs",
+              "RelativeDocumentMoniker": "Services\\ProveedorService.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\ProveedorService.cs",
+              "RelativeToolTip": "Services\\ProveedorService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:31:33.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\ProductoService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductoService.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\ProductoService.cs",
+              "RelativeToolTip": "Services\\ProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:30:30.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoriaService.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\CategoriaService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoriaService.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\CategoriaService.cs",
+              "RelativeToolTip": "Services\\CategoriaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:29:53.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProveedoresController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\ProveedoresController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProveedoresController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\ProveedoresController.cs",
+              "RelativeToolTip": "Controllers\\ProveedoresController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:28:03.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:26:58.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WebAPI1",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\WebAPI1.csproj",
+              "RelativeDocumentMoniker": "WebAPI1.csproj",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\WebAPI1.csproj",
+              "RelativeToolTip": "WebAPI1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T00:26:44.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Categoria.cs",
+              "RelativeToolTip": "Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:18:27.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Proveedor.cs",
+              "RelativeDocumentMoniker": "Models\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Proveedor.cs",
+              "RelativeToolTip": "Models\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:15:43.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:14:12.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "Models\\Rol.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\Rol.cs",
+              "RelativeToolTip": "Models\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:09:05.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeleteUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\DTOs\\DeleteUserDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\DeleteUserDto.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\DTOs\\DeleteUserDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\DeleteUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T00:34:43.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\DTOs\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\DTOs\\UpdateUserDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T00:34:43.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:09:06.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:49:18.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:34:31.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RegisterUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\DTOs\\RegisterUserDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\RegisterUserDto.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\DTOs\\RegisterUserDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\RegisterUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:27:08.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:21:37.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Models\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Models\\WeatherForecast.cs",
+              "RelativeToolTip": "Models\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:19:26.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:18:37.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Downloads\\panExa\\ExamenWeb3\\WebAPI1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:16:13.158Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
